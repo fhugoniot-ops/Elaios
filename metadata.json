@@ -1,0 +1,6 @@
+{
+  "name": "ELAIOS — Kalamata",
+  "description": "Maison suisse d'huile d'olive vierge extra AOP Kalamata issue de domaines familiaux en Messénie (Grèce). Récolte 2026/2027, 100 % Koroneiki, allocation privée.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
