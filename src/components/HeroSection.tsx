@@ -1,6 +1,9 @@
 import { useState } from 'react';
 import { ArrowDownRight } from 'lucide-react';
 import type { TranslationSchema } from '../i18n/translations';
+import heroImg from '../assets/images/hero_messenia_grove_1796821283573.jpg';
+
+const labelImgSrc = `${import.meta.env.BASE_URL}assets/aistudio/Gemini_Generated_Image_aeruu7aeruu7aeru_f19884d1.jpeg`;
 
 interface HeroSectionProps {
   t: TranslationSchema['hero'];
@@ -51,7 +54,7 @@ export function HeroSection({ t }: HeroSectionProps) {
             <div className="relative h-full min-h-[300px] sm:min-h-[400px] border border-[#B89758]/45 bg-[#F1ECE1] overflow-hidden">
               {!heroImgFailed ? (
                 <img
-                  src="/src/assets/images/hero_messenia_grove_1796821283573.jpg"
+                  src={heroImg}
                   alt={t.imageAlt}
                   referrerPolicy="no-referrer"
                   onError={() => setHeroImgFailed(true)}
@@ -72,7 +75,7 @@ export function HeroSection({ t }: HeroSectionProps) {
               {!labelImgFailed && (
                 <figure className="hidden sm:block absolute bottom-4 right-4 w-40 bg-[#F8F5EE] p-1.5 border border-[#B89758]/70 shadow-md">
                   <img
-                    src="/assets/aistudio/Gemini_Generated_Image_aeruu7aeruu7aeru_f19884d1.jpeg"
+                    src={labelImgSrc}
                     alt={t.labelImageAlt}
                     referrerPolicy="no-referrer"
                     onError={() => setLabelImgFailed(true)}

@@ -41,7 +41,6 @@ export interface TranslationSchema {
       specLine: string;
       description: string;
       usageNote: string;
-      image: string;
       imageAlt: string;
     }[];
   };
@@ -180,7 +179,6 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
           description:
             "Pensé pour la table, l'assaisonnement à cru et les attentions gastronomiques. Son bec verseur de précision préserve l'huile de l'oxydation à chaque service.",
           usageNote: 'Idéal à cru sur légumes rôtis, poissons blancs et pains au levain',
-          image: '/src/assets/images/bottle_elaios_500ml_1796821283975.jpg',
           imageAlt: "Flacon ELAIOS 500 ml en verre vert foncé avec bouchon verseur doré",
         },
         {
@@ -192,7 +190,6 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
           description:
             'Format généreux destiné aux amateurs quotidiens et aux passionnés de cuisine méditerranéenne exigeants sur la pureté et la provenance.',
           usageNote: 'Recommandé pour les cuissons douces et les préparations quotidiennes',
-          image: '/src/assets/images/bottle_elaios_1000ml_1796821283321.jpg',
           imageAlt: 'Flacon ELAIOS 1 litre en verre vert foncé et coupelle de dégustation',
         },
       ],
@@ -382,7 +379,6 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
           description:
             'Designed for the dining table, raw finishing, and gastronomic gifting. Its precision pourer protects the oil from oxidation with every pour.',
           usageNote: 'Ideal raw over roasted vegetables, line-caught fish, and sourdough',
-          image: '/src/assets/images/bottle_elaios_500ml_1796821283975.jpg',
           imageAlt: 'ELAIOS 500 ml dark green glass bottle with brushed gold pourer cap',
         },
         {
@@ -394,7 +390,6 @@ export const TRANSLATIONS: Record<Language, TranslationSchema> = {
           description:
             'A generous format crafted for daily aficionados and Mediterranean cooking enthusiasts who refuse compromise on purity and provenance.',
           usageNote: 'Recommended for gentle cooking and daily Mediterranean cuisine',
-          image: '/src/assets/images/bottle_elaios_1000ml_1796821283321.jpg',
           imageAlt: 'ELAIOS 1 liter dark green glass bottle beside a ceramic tasting bowl',
         },
       ],

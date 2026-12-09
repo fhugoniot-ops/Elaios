@@ -1,5 +1,6 @@
 import { useState } from 'react';
 import type { TranslationSchema } from '../i18n/translations';
+import harvestImg from '../assets/images/harvest_koroneiki_olives_1796821284287.jpg';
 
 interface EstatesSectionProps {
   t: TranslationSchema['estates'];
@@ -30,7 +31,7 @@ export function EstatesSection({ t }: EstatesSectionProps) {
               <div className="aspect-[4/3] w-full overflow-hidden">
                 {!imgFailed ? (
                   <img
-                    src="/src/assets/images/harvest_koroneiki_olives_1796821284287.jpg"
+                    src={harvestImg}
                     alt={t.imageAlt}
                     referrerPolicy="no-referrer"
                     onError={() => setImgFailed(true)}

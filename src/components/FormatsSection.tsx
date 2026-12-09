@@ -1,6 +1,13 @@
 import { useState } from 'react';
 import { ArrowRight } from 'lucide-react';
 import type { TranslationSchema } from '../i18n/translations';
+import bottle500mlImg from '../assets/images/bottle_elaios_500ml_1796821283975.jpg';
+import bottle1000mlImg from '../assets/images/bottle_elaios_1000ml_1796821283321.jpg';
+
+const FORMAT_IMAGES: Record<'500ml' | '1l', string> = {
+  '500ml': bottle500mlImg,
+  '1l': bottle1000mlImg,
+};
 
 interface FormatsSectionProps {
   t: TranslationSchema['formats'];
@@ -36,7 +43,7 @@ export function FormatsSection({ t, onSelectFormat }: FormatsSectionProps) {
                 <div className="aspect-[4/3] w-full bg-[#E9E2D2] border-b border-[#B89758]/35 overflow-hidden">
                   {!hasFailed ? (
                     <img
-                      src={item.image}
+                      src={FORMAT_IMAGES[item.id]}
                       alt={item.imageAlt}
                       referrerPolicy="no-referrer"
                       onError={() =>
